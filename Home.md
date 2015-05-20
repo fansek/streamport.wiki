@@ -15,7 +15,6 @@
     <R> Stream<R> flatMap(Function<? super T, ? extends Traversable<? extends R>> mapper);
     <R> Stream<R> accumulate(Accumulator<? super T, ? extends R> accumulator);
     ```
-
 * Predicate, Function and Accumulator are inspired by Java 8 functional interfaces
 * AbstractStream is a default implementation of Stream contract
 * each AbstractStream must implement Traversable interface
