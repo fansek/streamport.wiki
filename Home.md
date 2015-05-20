@@ -27,3 +27,4 @@
 
 * immutability: AbstractStream is immutable
 * reusability: AbstractStream is reusable to the extent of its base Traversable reusability
+* null safe: execution fails early in AbstractStream when null occurs where it shouldn't
