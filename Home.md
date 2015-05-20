@@ -2,7 +2,9 @@
 
 * Traversable object implements following contract:
 
-    `void forEach(Consumer<? super T> consumer);`
+    ```java
+    void forEach(Consumer<? super T> consumer);
+    ```
 
 * argument Consumer is standard callback for element of a Traversable
 * note that Traversable is inspired by Java 8 java.lang.Iterable
