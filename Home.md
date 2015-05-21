@@ -19,9 +19,9 @@
 * AbstractStream is a default implementation of Stream contract
 * each AbstractStream must implement Traversable interface
 * sequence of stream operations:
-** AbstractStream is defined by itself and parent AbstractStream
-** leaf-to-root sequence of AbstractStreams is defined by AbstractStream parenthood
-** root AbstractStream has reference to base Traversable which is meant to hold the actual data to be traversed
+    * AbstractStream is defined by itself and parent AbstractStream
+    * leaf-to-root sequence of AbstractStreams is defined by AbstractStream parenthood
+    * root AbstractStream has reference to base Traversable which is meant to hold the actual data to be traversed
 
 ### AbstractStream key properties:
 
